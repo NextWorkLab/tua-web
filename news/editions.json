@@ -432,5 +432,43 @@
         }
       ]
     }
+  ],
+  "2026-11-29": [
+    {
+      "category": "Healthcare",
+      "title": "Hongcheon township plans home visits for 81 older residents",
+      "summary": "Hwachon Township in Hongcheon County announced that it will visit 81 older residents identified using National Health Insurance Service data between December and February. Staff will assess residents’ needs and, depending on eligibility and consent, connect them with services such as home nursing, long-term care or home safety improvements.",
+      "takeaway": "Companies developing home assessment or care coordination tools can use Hwachon’s process to see where their products might fit township-led visits and referrals.",
+      "sources": [
+        {
+          "label": "Hongcheon County announcement",
+          "url": "https://www.hongcheon.go.kr/www/selectEminwonNewsView.do?key=283&news_epct_no=21650&ofr_pageSize=10&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean stroke rehab trial tests taping alongside exercise",
+      "summary": "A single-site randomized trial in Gyeonggi Province assigned 47 chronic stroke inpatients to six weeks of shoulder blade stabilization exercise with or without kinesiology taping, and 44 completed the study. The taping group improved more in shoulder position sense, trunk control and arm motor function, but not in lower trapezius activation.",
+      "takeaway": "Rehabilitation technology companies planning Korean validation studies can use the trial’s measures to distinguish changes in muscle activation from changes in function.",
+      "sources": [
+        {
+          "label": "Journal of Clinical Medicine trial report",
+          "url": "https://www.mdpi.com/2077-0383/15/23/9355"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Jungang Jeil Hospital reopens kidney support device tender",
+      "summary": "Jungang Jeil Hospital reopened a tender on November 28 for continuous renal replacement therapy equipment under a program that supports emergency facilities in underserved areas. Electronic price bids and separately delivered technical documents are due by December 9 at 11:00 Korea time, and the notice specifies a three-year warranty from acceptance.",
+      "takeaway": "Overseas suppliers pursuing this tender should confirm that their Korean partner can document its authority to supply and service the equipment as well as meet the hospital’s warranty requirements.",
+      "sources": [
+        {
+          "label": "KONEPS hospital tender notice",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863484&bidPbancOrd=000&fileSeq=5&fileType=&prcmBsneSeCd=01"
+        }
+      ]
+    }
   ]
 }
