@@ -470,5 +470,47 @@
         }
       ]
     }
+  ],
+  "2026-11-30": [
+    {
+      "category": "Healthcare",
+      "title": "Hampyeong County plans to expand home-based care",
+      "summary": "Hampyeong County said on November 29 that its integrated care program had provided or arranged services for about 420 residents since launching in March. The county has set up intake desks in nine towns and townships and signed home-visit agreements with seven healthcare providers, and it plans to expand the program in 2027.",
+      "takeaway": "International home-care suppliers can use this model to identify local clinical and welfare partners that already coordinate services for residents at home.",
+      "sources": [
+        {
+          "label": "BetaNews reporting the county’s announcement (Korean)",
+          "url": "https://www.betanews.net/article/view/beta202611290024"
+        },
+        {
+          "label": "Hampyeong County program notice (Korean)",
+          "url": "https://www.hampyeong.go.kr/pg/GosiDetail.do?SEQ=31936&pageId=www273"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Yonsei study tracks gaps in access to care",
+      "summary": "Researchers at Yonsei University and Harvard analyzed four national survey waves covering 26,864 registered adults with disabilities in South Korea. Unmet healthcare needs peaked in 2020 across all preventive checkup groups, but the researchers found no evidence of lasting changes in the gaps between groups from 2017 to 2023.",
+      "takeaway": "Companies evaluating accessibility tools with Korean research partners can use the study’s survey measures to track unmet needs over time without treating checkup participation as proof of improved access.",
+      "sources": [
+        {
+          "label": "International Journal for Equity in Health study",
+          "url": "https://link.springer.com/article/10.1186/s12939-026-03143-z"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea adds selected surgical supplies to bundled payments",
+      "summary": "On November 27, South Korea’s Health Insurance Policy Deliberation Committee approved revised hospital payments for seven surgical diagnosis groups, scheduled to take effect in January 2027. The revision brings selected surgical cutting instruments and adhesion barriers into bundled payments for specified procedures, reducing the patient share for those items from 80% to 20%.",
+      "takeaway": "Overseas surgical suppliers should check whether their products fall within the revised bundles and account for that payment structure in hospital pricing discussions.",
+      "sources": [
+        {
+          "label": "Ministry of Health and Welfare announcement (Korean)",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791229&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
+        }
+      ]
+    }
   ]
 }
