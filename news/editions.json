@@ -512,5 +512,47 @@
         }
       ]
     }
+  ],
+  "2026-12-01": [
+    {
+      "category": "Healthcare",
+      "title": "Gwangju City reviews its 2027 integrated care plan",
+      "summary": "Gwangju City in Gyeonggi Province said on November 30 that its integrated care council had reviewed the 2027 plan and that the city had recorded 1,243 service referrals in 2026. The plan includes AI-assisted care, support for people taking multiple medications, and coordinated end-of-life care.",
+      "takeaway": "Companies offering home monitoring or medication management can follow how the city works with local care providers and pharmacists as it puts the plan into practice.",
+      "sources": [
+        {
+          "label": "Gwangju City announcement (Korean)",
+          "url": "https://www.gjcity.go.kr/portal/bbs/view.do?mId=0203010000&ptIdx=22&bIdx=349123"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean hospitals test a 12-week frailty program",
+      "summary": "A nonrandomized controlled study led by Pusan National University followed 59 adults aged 65 and older at four Korean long-term care hospitals. Participants offered group exercise, prompts for individual exercise, and frailty education showed greater improvements in Short Physical Performance Battery scores and grip strength than the comparison group.",
+      "takeaway": "The study gives companies developing physical function assessment tools a Korean example of how to measure residents repeatedly during a hospital-based exercise program.",
+      "sources": [
+        {
+          "label": "Journal of Korean Gerontological Nursing study",
+          "url": "https://www.jkgn.org/journal/view.php?number=723"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea publishes review guidance for focused ultrasound devices",
+      "summary": "On November 30, Korea’s Ministry of Food and Drug Safety published review guidance for focused ultrasound stimulation systems used in nonsurgical procedures such as wrinkle reduction. The guidance sets out performance tests and animal and clinical evidence considerations by intended use, including patient selection and trial endpoints.",
+      "takeaway": "Manufacturers can use the guidance to compare their existing test data with what Korean reviewers expect for the specific use they plan to claim.",
+      "sources": [
+        {
+          "label": "MFDS guidance (Korean)",
+          "url": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0011&menuKey=29&seq=16019"
+        },
+        {
+          "label": "MFDS announcement (Korean)",
+          "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50549"
+        }
+      ]
+    }
   ]
 }
