@@ -554,5 +554,43 @@
         }
       ]
     }
+  ],
+  "2026-12-02": [
+    {
+      "category": "Healthcare",
+      "title": "Bucheon opens a neighborhood health center in Yeokgok",
+      "summary": "Bucheon announced that the Yeokgok Health Living Support Center would open on December 2 with health checks, individualized counseling and follow-up for residents. The city’s planned frailty-prevention program combines circuit exercise, hands-on preparation of protein-rich meals and health monitoring.",
+      "takeaway": "Overseas companies offering community fitness or nutrition tools can look to Bucheon’s public health center to understand how their products might fit into local prevention programs.",
+      "sources": [
+        {
+          "label": "Bucheon city announcement",
+          "url": "https://news.bucheon.go.kr/home/kor/M337742440/board.do?act=detail&idx=cb00d1a0008a85e71a41b8741facbffe7b69d69d54696bb57bef2fbe92b73bde"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Busan hospital studies a change in breast surgery pain care",
+      "summary": "Kosin University Gospel Hospital compared records from 190 breast reconstruction patients before and after it replaced routine patient-controlled fentanyl with scheduled non-opioid pain relief and rescue tramadol as needed. Estimated median opioid exposure over 48 hours was lower after the switch, and recorded median pain scores differed by at most one point, but the retrospective comparison cannot establish causality.",
+      "takeaway": "Companies developing postoperative monitoring tools can look to the Busan team as a potential partner for prospective studies that use the same pain and recovery measures across patient groups.",
+      "sources": [
+        {
+          "label": "Journal of Clinical Medicine study",
+          "url": "https://www.mdpi.com/2077-0383/15/23/9423"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "National Cancer Center reopens patient monitor tender",
+      "summary": "South Korea’s National Cancer Center posted a revised tender on December 1 for patient monitors for its diagnostic laboratory, with a budget of KRW 23.17 million including VAT. The new notice relaxes a prior restriction on eligible bidders and is a call for bids, not a contract award.",
+      "takeaway": "Overseas monitor makers can use the revised notice to check bidder eligibility and required product documentation with a Korean distributor before deciding whether to bid.",
+      "sources": [
+        {
+          "label": "National Cancer Center tender notice",
+          "url": "https://ncc.re.kr/boardView.ncc?ntcId=8963&pageNum=1&uri=notice04"
+        }
+      ]
+    }
   ]
 }
