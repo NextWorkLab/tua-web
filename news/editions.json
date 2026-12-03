@@ -592,5 +592,43 @@
         }
       ]
     }
+  ],
+  "2026-12-03": [
+    {
+      "category": "Healthcare",
+      "title": "Yecheon recruits integrated care providers for 2027",
+      "summary": "Yecheon County is seeking nine providers across eight services for its 2027 integrated care program, including home nursing and in-home exercise. The county will accept applications in person from December 10 through 14.",
+      "takeaway": "Home-care technology suppliers can use the notice to identify which services the county is commissioning and where local provider partnerships may fit.",
+      "sources": [
+        {
+          "label": "Yecheon County recruitment notice (Korean)",
+          "url": "https://ycg.kr/open.content/ko/administrative/news/announcement/?id=32206"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean cohorts validate a DNA-based age estimator",
+      "summary": "A Seoul National University team trained a blood DNA methylation model on 1,008 men from a Korean health-screening cohort and tested it in an independent cohort of 2,350 people. In that validation cohort, the model estimated chronological age with a mean absolute error of 2.78 years.",
+      "takeaway": "Companies developing aging biomarkers can use this study as a benchmark for local cohort validation, not as evidence that the model predicts clinical outcomes.",
+      "sources": [
+        {
+          "label": "Clinical Epigenetics study",
+          "url": "https://link.springer.com/article/10.1186/s13148-026-02273-z"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea proposes streamlined quality audits for diagnostics",
+      "summary": "Korea’s Ministry of Food and Drug Safety proposed waiving repeat reviews when a client changes or is added at a contract manufacturing site with qualifying certification, and allowing Korean quality audits to be conducted jointly with Medical Device Single Audit Program reviews. The draft also proposes priority review for certain innovative or urgently needed in vitro diagnostics and is open for comment through December 22.",
+      "takeaway": "International diagnostic manufacturers using contract sites should check which certificates would qualify before assuming the proposed waiver applies.",
+      "sources": [
+        {
+          "label": "MFDS draft amendment and consultation notice (Korean)",
+          "url": "https://mfds.go.kr/brd/m_209/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=44340&srchFr=&srchTo=&srchTp=&srchWord="
+        }
+      ]
+    }
   ]
 }
