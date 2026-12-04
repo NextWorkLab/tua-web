@@ -630,5 +630,43 @@
         }
       ]
     }
+  ],
+  "2026-12-04": [
+    {
+      "category": "Healthcare",
+      "title": "Korea funds a national frailty assessment framework",
+      "summary": "South Korea’s disease control agency announced that its approved 2027 budget includes KRW 160 million to develop a national standard for assessing frailty in older adults. The announcement did not specify which assessment tools the standard would use.",
+      "takeaway": "Companies that offer frailty or physical function assessments should watch for the draft criteria before proposing pilots with Korean care providers.",
+      "sources": [
+        {
+          "label": "KDCA budget announcement",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792187&pWiseMinistry=ministryNews&repCode=B00023&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "National Cancer Center prepares rare-cancer Phase 1 trial",
+      "summary": "South Korea’s National Cancer Center said its research team and a contract research organization completed a final review of the application documents for a planned Phase 1 study of KN510713 in advanced osteosarcoma and melanoma. The announcement did not report regulatory approval or patient enrollment for the planned study.",
+      "takeaway": "Oncology developers looking for a Korean early-phase partner can look to the center’s sarcoma, rare cancer and clinical trial teams.",
+      "sources": [
+        {
+          "label": "National Cancer Center announcement",
+          "url": "https://www.ncc.re.kr/prBoardView1.ncc?nwsId=11799"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea funds planning for a medical device review system",
+      "summary": "South Korea’s Ministry of Food and Drug Safety announced that its approved 2027 budget sets aside KRW 600 million to plan a system that uses AI to support medical device reviews. During budget deliberations, the National Assembly separately added KRW 600 million to compare digital medical product rules across markets and develop international guidance.",
+      "takeaway": "Device makers should watch for future guidance while continuing to prepare submissions under the current approval requirements.",
+      "sources": [
+        {
+          "label": "MFDS budget announcement",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792226"
+        }
+      ]
+    }
   ]
 }
