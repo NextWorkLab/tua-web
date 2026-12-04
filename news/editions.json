@@ -668,5 +668,43 @@
         }
       ]
     }
+  ],
+  "2026-12-05": [
+    {
+      "category": "Healthcare",
+      "title": "Namyangju seeks post-discharge care providers",
+      "summary": "Namyangju opened a call for providers to support eligible residents preparing to return home after a hospital stay. Qualified organizations can apply through December 14 by email or in person.",
+      "takeaway": "Companies offering discharge coordination or home-support tools can use the call to identify the types of local providers they could work with.",
+      "sources": [
+        {
+          "label": "Namyangju City provider notice",
+          "url": "https://nyj.go.kr/www/selectEminwonWebView.do?key=2492&pk=90579&sa1=01&sa1=02&sa1=04&sa1=05"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Cheongju hospital wins support for cell therapy study",
+      "summary": "Cheongju Hankook Hospital announced government research funding for a single-arm study that plans to recruit 13 colorectal or breast cancer patients with persistent lymphopenia after complete remission. The team plans to measure lymphocyte counts and quality of life after participants receive a treatment made from their own lymphocytes.",
+      "takeaway": "For cell therapy developers, the award identifies a regional Korean hospital preparing to run a study, but the announcement provides no efficacy results.",
+      "sources": [
+        {
+          "label": "Cheongju Hankook Hospital research announcement",
+          "url": "https://www.hanhsp.co.kr/Sub05/Sub05_10.asp?Mode=V&ModuleID=1&Srno=3590"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea sets a plan for public hospital AI adoption",
+      "summary": "Korea’s public healthcare policy committee approved the 2026–2030 public healthcare plan on December 4. The plan calls for standardizing data across public hospitals and starts its proposed AI rollout with support for adopting commercially available clinical AI systems.",
+      "takeaway": "Clinical AI vendors should watch for individual hospital procurement notices and prepare to explain how their products exchange data with hospital systems.",
+      "sources": [
+        {
+          "label": "Ministry of Health and Welfare plan announcement",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792402&pWise=mSub&pWiseSub=C5"
+        }
+      ]
+    }
   ]
 }
