@@ -706,5 +706,43 @@
         }
       ]
     }
+  ],
+  "2026-12-06": [
+    {
+      "category": "Healthcare",
+      "title": "Buan County seeks providers for 2027 integrated care",
+      "summary": "Buan County announced recruitment for organizations to deliver integrated medical and long-term care to older adults, people with disabilities and others who need support in 2027. Applications must be submitted in person to the county’s Integrated Care Team from December 16 through 21.",
+      "takeaway": "Companies offering home-care or care coordination tools can use the notice to understand how the county selects local service partners.",
+      "sources": [
+        {
+          "label": "Buan County notice (Korean)",
+          "url": "https://www.buan.go.kr/board/view.buan?boardId=BBS_0000054&dataSid=372681&menuCd=DOM_000000103001003000"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean team tests AI support for oncology coverage reviews",
+      "summary": "Researchers used records from Seoul National University Bundang Hospital to test OncoClaim, an AI tool designed to help assess whether cancer drugs meet Korean reimbursement criteria. In a separate evaluation with 50 professionals from 21 institutions, accuracy rose from 70.13% to 92.67% after they reviewed the tool’s output, but incorrect AI advice also led to some initially correct judgments being reversed.",
+      "takeaway": "Health AI companies planning Korean validation studies can use this design to measure both improved decisions and errors introduced by the tool before testing it in routine care.",
+      "sources": [
+        {
+          "label": "Journal of Medical Systems study",
+          "url": "https://link.springer.com/article/10.1007/s10916-026-02497-9"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "North Gyeongsang tenders pediatric rehabilitation equipment",
+      "summary": "North Gyeongsang Province opened a tender for 401 units across 58 equipment types for its regional public pediatric rehabilitation center, including a robot-assisted exercise device. The equipment is being procured as a single package, with electronic bids due December 15 at 15:00 Korea time.",
+      "takeaway": "Overseas rehabilitation suppliers can use the notice to assess the package scope and check whether an eligible Korean distributor can bid and meet local technical-support requirements.",
+      "sources": [
+        {
+          "label": "North Gyeongsang tender notice, reproduced by BidPro (Korean)",
+          "url": "https://www.bidpro.co.kr/n0_ipchal/konggo/item/konggo_view.asp?num=5542958"
+        }
+      ]
+    }
   ]
 }
