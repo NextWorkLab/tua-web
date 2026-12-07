@@ -744,5 +744,51 @@
         }
       ]
     }
+  ],
+  "2026-12-07": [
+    {
+      "category": "Healthcare",
+      "title": "Seongdong pairs meal kits with home visits",
+      "summary": "Seoul’s Seongdong District reported that its integrated care program provides meal kits and home consultations to 75 older residents who struggle to prepare meals after a hospital discharge or a decline in health. The district works with a home-care welfare provider and a local self-sufficiency center, and has trained 10 residents to make visits and flag other needs.",
+      "takeaway": "Nutrition and home-monitoring companies can use the program to identify local delivery partners and understand how a service might fit into existing home visits.",
+      "sources": [
+        {
+          "label": "Seongdong District release (Korean)",
+          "url": "https://sd.go.kr/main/selectBbsNttView.do?bbsNo=188&key=1477&nttNo=363840"
+        },
+        {
+          "label": "Newsis coverage (Korean)",
+          "url": "https://nwww.newsis.com/view/NISX20261206_0003897433"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Yonsei team studies early transfusion in pulmonary embolism",
+      "summary": "A retrospective study at Severance Hospital and Gangnam Severance Hospital analyzed records from 2,383 emergency department patients with acute pulmonary embolism. After adjustment, red blood cell transfusion within 24 hours was not significantly associated with 30- or 90-day mortality, but the study could not rule out important benefits or harms.",
+      "takeaway": "Companies studying acute-care products can look to the two hospitals as potential research partners and use the study’s limitations to plan prospective validation.",
+      "sources": [
+        {
+          "label": "Scientific Reports study",
+          "url": "https://www.nature.com/articles/s41598-026-83320-w"
+        },
+        {
+          "label": "Publisher’s full manuscript",
+          "url": "https://www.nature.com/articles/s41598-026-83320-w_reference.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Mungyeong Jeil Hospital tenders EEG and neurostimulation equipment",
+      "summary": "Mungyeong Jeil Hospital issued an electronic tender for one electroencephalography system and one neurostimulation device for its developmental disability and behavioral development center. Bids close December 10 at 10:00 Korea time, and the tender specifies delivery within 30 days of contracting and a three-year warranty.",
+      "takeaway": "Overseas suppliers can check whether a Korean distributor meets the tender’s small-business eligibility and can provide the required service support.",
+      "sources": [
+        {
+          "label": "Hospital tender notice reproduced by BidPro (Korean)",
+          "url": "https://www.bidpro.co.kr/n0_ipchal/konggo/item/konggo_view.asp?num=5542962"
+        }
+      ]
+    }
   ]
 }
