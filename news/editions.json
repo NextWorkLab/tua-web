@@ -790,5 +790,43 @@
         }
       ]
     }
+  ],
+  "2026-12-08": [
+    {
+      "category": "Healthcare",
+      "title": "Yeosu recruits community care providers for 2027",
+      "summary": "Yeosu is accepting applications from local organizations through December 11 to deliver nine integrated care services in 2027. The program includes home exercise, home adaptations and daily living support, and will serve eligible older adults and people with severe disabilities, including residents of the city's islands.",
+      "takeaway": "Overseas home-care and rehabilitation companies can use the call to identify local service providers as potential implementation partners.",
+      "sources": [
+        {
+          "label": "Yeosu City announcement",
+          "url": "https://news.yeosu.go.kr/news/articleView.html?idxno=42134"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Seoul hospital registers a symptom-first cystitis trial",
+      "summary": "Soonchunhyang University Seoul Hospital registered a randomized trial comparing initial symptom relief with immediate antibiotics in adult women with uncomplicated or recurrent cystitis. The registry lists symptom response on day seven as the primary outcome and also tracks antibiotic use and recurrence; it does not report results.",
+      "takeaway": "Companies developing urinary diagnostics or symptom-tracking tools can use the protocol to see which outcomes this Korean research site plans to collect.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov study record (NCT07979322)",
+          "url": "https://clinicaltrials.gov/study/NCT07979322"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Seoul veterans hospital reopens bacterial analyzer tender",
+      "summary": "VHS Medical Center in Seoul issued a third call for bids on December 7 for an automated bacterial analyzer. The notice calls for separate specification and price submissions in the same bidding process, with bids due by December 15 at 10:00 Korea time.",
+      "takeaway": "International diagnostics suppliers can use the hospital's specification sheet and bidder requirements to assess whether to bid through a Korean partner.",
+      "sources": [
+        {
+          "label": "Korea Veterans Health Service procurement notice",
+          "url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?mi=32388&nttSn=192097"
+        }
+      ]
+    }
   ]
 }
