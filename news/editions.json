@@ -828,5 +828,43 @@
         }
       ]
     }
+  ],
+  "2026-12-09": [
+    {
+      "category": "Healthcare",
+      "title": "Uljin recruits integrated care providers for 2027",
+      "summary": "Uljin County opened recruitment for organizations to provide home help, meals, transport, in-home bathing and home adaptations through its 2027 integrated care program. Applications are accepted in person at the county’s Integrated Care Team from December 9 through December 15.",
+      "takeaway": "Companies offering home-care products can use the notice to see which services the county is commissioning and which types of local providers could be partners.",
+      "sources": [
+        {
+          "label": "Uljin County recruitment notice (Korean)",
+          "url": "https://www.uljin.go.kr/index.uljin?ancmtMgtNo=36627&menuCd=DOM_000000103002007001&type=view"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Chung-Ang registers a trial of AI-assisted emergency X-ray reading",
+      "summary": "Chung-Ang University Hospital registered a randomized trial that plans to enroll 8,872 adults undergoing chest X-rays in its emergency department. The trial will compare AI-assisted and conventional reading on whether physicians correctly identify at least one of five target findings, with blinded radiologists assessing the reference standard and no results posted yet.",
+      "takeaway": "Imaging software companies can look to this design for how a Korean hospital plans to validate AI in its existing emergency workflow.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov trial record (NCT07981246)",
+          "url": "https://clinicaltrials.gov/study/NCT07981246"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea proposes a combined review route for Class II devices",
+      "summary": "On December 8, Korea’s Ministry of Food and Drug Safety proposed allowing applicants for eligible Class II devices to request technical-document review and certification together when applying to the National Institute of Medical Device Safety Information. The existing process requires a completed technical review before certification, and the proposed combined route is not yet in effect.",
+      "takeaway": "Overseas manufacturers considering Korean certification can assess whether this optional route could simplify their submission if the proposal is adopted.",
+      "sources": [
+        {
+          "label": "MFDS draft amendment and consultation notice (Korean)",
+          "url": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0009&menuKey=33&seq=44342"
+        }
+      ]
+    }
   ]
 }
