@@ -866,5 +866,43 @@
         }
       ]
     }
+  ],
+  "2026-12-10": [
+    {
+      "category": "Healthcare",
+      "title": "Gimpo opens applications for six home-care services",
+      "summary": "Gimpo opened a call for local providers to deliver six integrated-care services in 2027, including home help, transport, bathing, grooming, meals and home modifications. Eligible Gimpo-based providers can apply in person from December 16 to 18.",
+      "takeaway": "Overseas home-care companies can use the call to identify service categories where a qualified local provider could be a partner.",
+      "sources": [
+        {
+          "label": "Gimpo City provider call (Korean)",
+          "url": "https://www.gimpo.go.kr/portal/ntfcPblancView.do?cate_cd=1&key=1004&ntcn_no=76839&pageIndex=2&searchCnd=not_ancmt_sj"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Seoul trial compares nerve monitoring under two anesthetics",
+      "summary": "A newly registered Seoul National University Hospital randomized noninferiority trial plans to enroll 130 adults undergoing thyroid surgery and compare remimazolam with propofol. The primary measure is the proportion with a nerve-monitoring signal of at least 500 microvolts when the recurrent laryngeal nerve is first identified, and no results have been posted.",
+      "takeaway": "For nerve-monitoring manufacturers, the protocol offers an example of how a Korean hospital defines an adequate signal in an operating-room validation study.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov protocol NCT07983677",
+          "url": "https://clinicaltrials.gov/study/NCT07983677"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea updates medical-device clinical trial filing fees",
+      "summary": "An amendment to Korea’s Medical Devices Act enforcement rule was promulgated on December 9 and took effect on December 10. It revises fees for clinical trial plan filings and for designating clinical and nonclinical testing institutions, while covered applications submitted before the effective date retain the old fee rules.",
+      "takeaway": "Overseas device makers planning Korean clinical validation should check the amended fee schedule before budgeting a new application or a change to an approved trial plan.",
+      "sources": [
+        {
+          "label": "National Law Information Center: amended rule and transitional provisions (Korean)",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292663"
+        }
+      ]
+    }
   ]
 }
