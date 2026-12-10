@@ -904,5 +904,43 @@
         }
       ]
     }
+  ],
+  "2026-12-11": [
+    {
+      "category": "Healthcare",
+      "title": "Gumi plans seven-day support for urgent care gaps",
+      "summary": "Gumi announced a plan to provide urgent help within seven days of application, including after hospital discharge, while residents wait for regular integrated care. For 2027, the city plans to work with 12 private providers across six services, including home exercise and bathing.",
+      "takeaway": "Overseas companies offering home-care tools can look to local service providers for partnerships around rapid discharge support and follow-up.",
+      "sources": [
+        {
+          "label": "Gumi City program announcement (Korean)",
+          "url": "https://www.gumi.go.kr/well/bbs/view.do?bbsSn=2221&key=2505131356982"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Jaseng registers a four-site study of lumbar pain care",
+      "summary": "Jaseng Medical Foundation registered a prospective observational study that plans to follow 150 patients already scheduled to receive polydeoxyribonucleotide pharmacopuncture as part of routine care. The primary outcome is the change in pain scores at four weeks, with disability scores and adverse events also tracked and no results posted.",
+      "takeaway": "Companies developing spine rehabilitation or outcomes tools can use the registry to identify Korean sites collecting standardized pain and disability measures in routine care.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov protocol NCT07985146",
+          "url": "https://clinicaltrials.gov/study/NCT07985146"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea accepts WHO-reviewed evidence for diagnostic submissions",
+      "summary": "On December 10, Korea’s Ministry of Food and Drug Safety amended its in vitro diagnostic rules to recognize eligible clinical performance data accepted or relied on in WHO prequalification. The amendment also allows focused review of supplemented data when an application was returned solely because its clinical performance evidence was insufficient.",
+      "takeaway": "Overseas diagnostic manufacturers can check whether their WHO prequalification evidence meets Korea’s submission requirements before commissioning new studies.",
+      "sources": [
+        {
+          "label": "MFDS final amendment No. 2026-83 (Korean)",
+          "url": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0008&menuKey=28&seq=15214"
+        }
+      ]
+    }
   ]
 }
