@@ -942,5 +942,43 @@
         }
       ]
     }
+  ],
+  "2026-12-12": [
+    {
+      "category": "Healthcare",
+      "title": "Gwangmyeong seeks more meal and short-term care providers",
+      "summary": "On December 11, Gwangmyeong opened an additional recruitment round for organizations that can provide meal support or short-term care to residents facing gaps in existing services. Applications close December 15, and selected providers will serve from January through December 2027.",
+      "takeaway": "Overseas home-care companies can use the call to identify local partners in meal delivery or short-term care rather than treating it as a tender for equipment.",
+      "sources": [
+        {
+          "label": "Gwangmyeong City provider notice (Korean)",
+          "url": "https://www.gm.go.kr/pt/user/nftcBbs/BD_selectNftcBbsDetail.do?q_nftcBbsCode=1001&q_nftcBbsMgtno=69331&q_currPage=1"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Seven Korean hospitals plan a trial of rhythm recurrence after ablation",
+      "summary": "Ewha Womans University Mokdong Hospital registered a randomized trial across seven Korean hospitals that plans to enroll 436 adults with atrial fibrillation and heart failure with preserved ejection fraction to compare catheter ablation with or without finerenone. The primary outcome is time to the first documented atrial arrhythmia recurrence through 12 months, excluding the first three months after ablation, and no results have been posted.",
+      "takeaway": "For cardiac monitoring companies, the protocol names potential Korean research partners and shows how wearable ECG and Holter monitoring fit into a multicenter follow-up study.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov protocol NCT07987460",
+          "url": "https://clinicaltrials.gov/study/NCT07987460"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea opens a call for hospital evaluations of locally made devices",
+      "summary": "The Korea Health Industry Development Institute is accepting applications through January 27 at 18:00 KST to support post-market clinical evaluations of medical devices already authorized in Korea. Eligible consortia must be led by the domestic device manufacturer and include at least one qualifying Korean medical institution.",
+      "takeaway": "The program is not a direct funding route for imported devices, but its evaluation requirements show overseas manufacturers what evidence Korean hospital partners may be asked to produce.",
+      "sources": [
+        {
+          "label": "KHIDI call and eligibility notice (Korean)",
+          "url": "https://www.khidi.or.kr/board/view?linkId=48957912&menuId=MENU01108"
+        }
+      ]
+    }
   ]
 }
