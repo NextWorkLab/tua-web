@@ -980,5 +980,47 @@
         }
       ]
     }
+  ],
+  "2026-12-13": [
+    {
+      "category": "Healthcare",
+      "title": "Korea reviews its first five-year integrated care plan",
+      "summary": "On December 11, the Ministry of Health and Welfare convened its integrated care policy committee to review the draft national plan for 2026–2030. The draft proposes broader eligibility, expanded health and care services, and steps to narrow regional gaps, and still awaits review before final publication.",
+      "takeaway": "Overseas home-care companies can use the draft to track which services may expand, but should wait for final rules and local calls before assuming a funding opportunity.",
+      "sources": [
+        {
+          "label": "Ministry of Health and Welfare release (Korean)",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793298&pWise=mSub&pWiseSub=C2"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean trial to test sequential treatment for advanced osteopenia",
+      "summary": "Yeouido St. Mary’s Hospital registered an open-label, randomized phase 4 trial that plans to enroll 200 postmenopausal women with advanced osteopenia and compare sequential denosumab and zoledronic acid plus calcium, vitamin D and lifestyle management with those supportive measures alone. The primary outcome is percentage change in lumbar spine bone mineral density at 24 months, and no results have been posted.",
+      "takeaway": "For bone-health technology companies, the protocol provides an example of a two-year imaging endpoint and identifies a Korean clinical research contact.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov protocol NCT07988487",
+          "url": "https://clinicaltrials.gov/study/NCT07988487"
+        },
+        {
+          "label": "Official registry record",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07988487"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Sae Tongyeong Hospital tenders a portable chest compression device",
+      "summary": "Sae Tongyeong Hospital opened a December 12 tender for a portable mechanical chest compression device under an equipment support program for underserved emergency care facilities, with a base price of KRW 29 million including VAT. The notice limits bidders to eligible smaller businesses based in Busan or South Gyeongsang and sets the electronic bid deadline for December 17 at 17:00 KST.",
+      "takeaway": "Overseas emergency-device makers can use the tender to assess whether a regional distributor meets the buyer’s location and medical-device licensing requirements.",
+      "sources": [
+        {
+          "label": "Hospital tender on Korea’s procurement portal (Korean PDF)",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899986&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=21"
+        }
+      ]
+    }
   ]
 }
