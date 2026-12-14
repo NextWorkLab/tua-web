@@ -1060,5 +1060,47 @@
         }
       ]
     }
+  ],
+  "2026-12-15": [
+    {
+      "category": "Healthcare",
+      "title": "Gimpo seeks providers for a community rehabilitation exercise program",
+      "summary": "Gimpo opened a separate call on December 14 for providers to deliver exercise support to residents whose physical function has declined because of frailty, illness or a hospital stay. Applications close December 21, and eligible Gimpo-based organizations must have qualified physical or occupational therapy staff and liability insurance.",
+      "takeaway": "Overseas companies offering rehabilitation or functional assessment tools can use the call to identify what a qualified local service partner would need, rather than treating it as an equipment tender.",
+      "sources": [
+        {
+          "label": "Gimpo City provider call 2026-3298 (Korean)",
+          "url": "https://m1.gimpo.go.kr/portal/ntfcPblancView.do?cate_cd=&key=1004&ntcn_no=76891&pageIndex=1&searchCnd=all"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korea University Anam Hospital registers a shoulder-surgery pain trial",
+      "summary": "Korea University Anam Hospital registered a randomized phase 4 trial planning to enroll 198 adults to compare two preoperative pregabalin regimens with no pregabalin in patients scheduled for arthroscopic rotator cuff repair. The primary endpoint is fentanyl delivered by patient-controlled analgesia in the first 48 hours after surgery, and recruitment has not yet started.",
+      "takeaway": "For companies developing perioperative products, the protocol shows how a Korean study team plans to use infusion-device logs alongside patient-reported pain and recovery measures.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov protocol NCT07990515",
+          "url": "https://clinicaltrials.gov/study/NCT07990515"
+        },
+        {
+          "label": "Official registry record",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07990515"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea proposes three new medical device classifications",
+      "summary": "South Korea’s Ministry of Food and Drug Safety opened a consultation on December 14 proposing new Class 2 categories for optical coherence tomography devices and lasers used to perforate the zona pellucida, plus a Class 1 category for disposable cupping cups. The draft would also rename the existing lung-volume device category in English and revise several device definitions, but the changes are not final.",
+      "takeaway": "Manufacturers can compare their intended use with the draft categories and definitions before preparing a Korean submission, while checking the final notice before changing their filing strategy.",
+      "sources": [
+        {
+          "label": "MFDS draft notice 2026-595 (Korean)",
+          "url": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0009&menuKey=33&seq=44347"
+        }
+      ]
+    }
   ]
 }
