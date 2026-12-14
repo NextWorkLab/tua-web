@@ -1022,5 +1022,43 @@
         }
       ]
     }
+  ],
+  "2026-12-14": [
+    {
+      "category": "Healthcare",
+      "title": "Pyeongchang recruits providers for in-home support",
+      "summary": "Pyeongchang County opened applications on December 14 for organizations to deliver household assistance under its 2027 integrated care program. The county is accepting applications through December 21 for services aimed at residents who need help managing daily life at home.",
+      "takeaway": "Overseas home-care companies can use the call to identify potential local service partners, rather than treating it as a tender for technology.",
+      "sources": [
+        {
+          "label": "Pyeongchang County provider notice (Korean)",
+          "url": "https://pc.go.kr/portal/government/government-notification?noticeMgrNo=43010"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Seoul hospital recruits for a drug-combination study",
+      "summary": "H Plus Yangji Hospital posted a recruitment notice for an open-label, randomized crossover trial in healthy adults comparing coadministration of THP-00101 and THP-00102 with THP-001 alone. The trial will compare safety and pharmacokinetics, and the hospital scheduled screening to begin December 13.",
+      "takeaway": "Overseas drug developers evaluating Korean trial sites can use this study to assess the hospital’s capacity for crossover studies involving inpatient dosing and outpatient follow-up.",
+      "sources": [
+        {
+          "label": "H Plus Yangji Hospital recruitment notice (Korean)",
+          "url": "https://hyjhbri.com/sub/sub05_01.php?boardid=gongo&category=&idx=521&mode=view&offset=0&sk=&sw="
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Yongin Severance reopens a tender for a rehabilitation laser",
+      "summary": "Yongin Severance Hospital reissued its tender on December 11 for one low-level laser therapy system for its rehabilitation medicine department. The notice sets December 28 at 17:00 KST as the registration deadline and January 5 at 17:00 KST as the bid opening.",
+      "takeaway": "Overseas rehabilitation-device makers can use the tender to check what their Korean distribution partner would need to submit, including English specifications and applicable device-business licenses.",
+      "sources": [
+        {
+          "label": "Yonsei University Health System tender BD261100022 (Korean)",
+          "url": "https://gsph.yonsei.ac.kr/news/bid-notice2.do?id=6ea7fb1b-cbe5-452c-b5da-f0d9b0682a5f&mode=view"
+        }
+      ]
+    }
   ]
 }
