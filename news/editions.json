@@ -1102,5 +1102,43 @@
         }
       ]
     }
+  ],
+  "2026-12-16": [
+    {
+      "category": "Healthcare",
+      "title": "Ulsan proposes expanding integrated community care",
+      "summary": "Ulsan unveiled a proposed 2027 integrated-care plan with 15 projects, including assisted taxi rides to medical appointments and a pilot for home nursing after discharge. The city expects to finalize the plan after its integrated support council reviews it on December 29.",
+      "takeaway": "Overseas home-care and remote-support companies can use the proposal to identify potential municipal and district partners before implementation details are set.",
+      "sources": [
+        {
+          "label": "Ulsan Metropolitan Government announcement (Korean)",
+          "url": "https://www.ulsan.go.kr/u/rep/bbs/view.ulsan?bbsId=BBS_0000000000000027&dataId=185765&mId=001004003001000000"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Chonnam hospital registers Mindlink app evaluation",
+      "summary": "A newly posted registry record from Chonnam National University Hospital describes a two-month, nonrandomized study targeting 174 Mindlink users with stable psychiatric conditions. The study compares structured in-app gratitude journaling with a waitlist group and assesses subjective well-being, usability and satisfaction.",
+      "takeaway": "Digital mental-health companies can look to this team and study design when planning local evaluations that measure both product use and patient-reported outcomes.",
+      "sources": [
+        {
+          "label": "KHIDI clinical study record KCT0013139",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013139&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Incheon St. Mary’s Hospital seeks a flow cytometer",
+      "summary": "The hospital issued a tender for a flow cytometer for its research support team, with bids due December 23 at 3 p.m. Korea time. It requires the applicable Korean device authorization, a GMP certificate and a service location in Incheon, Seoul or Gyeonggi Province.",
+      "takeaway": "Overseas suppliers should verify their local service coverage and check whether they meet the tender’s alternatives for hospital supply history or departmental endorsement.",
+      "sources": [
+        {
+          "label": "Incheon St. Mary’s Hospital tender 2026-43 (Korean)",
+          "url": "https://www.cmcism.or.kr/center/bidding_view?seq=384"
+        }
+      ]
+    }
   ]
 }
