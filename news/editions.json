@@ -1140,5 +1140,43 @@
         }
       ]
     }
+  ],
+  "2026-12-17": [
+    {
+      "category": "Healthcare",
+      "title": "Daejeon plans to expand its integrated care budget",
+      "summary": "At its December 16 review with district officials and service providers, Daejeon said it plans to raise 2027 integrated care spending to KRW 9.7 billion, up 83.9% from 2026. The city says the additional funding would expand locally tailored services and improve referrals between care providers.",
+      "takeaway": "Overseas home-care companies can use the city's district-level programs to identify potential delivery partners before individual projects are announced.",
+      "sources": [
+        {
+          "label": "Daejeon Metropolitan City release (Korean)",
+          "url": "https://daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&ntatcSeq=1532981720"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Cheongju University plans a video-guided stroke rehabilitation trial",
+      "summary": "A newly registered Cheongju University trial will randomize 57 people with subacute stroke to practice movements either while watching a demonstration video or after watching it. The four-week trial lists the Fugl-Meyer upper-extremity assessment as its primary measure and had not yet started recruiting at registration.",
+      "takeaway": "Rehabilitation technology companies can use the study as an example of how a Korean team is evaluating video-guided training against an active comparator.",
+      "sources": [
+        {
+          "label": "KHIDI clinical study record KCT0013157",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013157&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Ewha Womans University Seoul Hospital seeks a surgical aspirator",
+      "summary": "The hospital opened a tender on December 16 for one ultrasonic surgical aspiration system for its surgery department, with documents due December 24 at 11:00 a.m. Korea time. The hospital will assess technical compliance first and select the lowest priced qualifying bid within its budgeted ceiling.",
+      "takeaway": "Overseas suppliers should check that their local bid partner can document compliance with the hospital's specifications and include any installation work in its quote.",
+      "sources": [
+        {
+          "label": "Ewha Womans University Seoul Hospital tender (Korean)",
+          "url": "https://seoul.eumc.ac.kr/m/intro/bid/view.do?bbs_no=32062"
+        }
+      ]
+    }
   ]
 }
