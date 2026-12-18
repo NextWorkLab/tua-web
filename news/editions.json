@@ -1178,5 +1178,43 @@
         }
       ]
     }
+  ],
+  "2026-12-18": [
+    {
+      "category": "Healthcare",
+      "title": "Gwangyang plans three new community care services",
+      "summary": "Gwangyang said on December 17 that its integrated care council reviewed the city’s 2027 plan. The city plans to subsidize patient copayments for long-term care home medical services, provide AI-enabled care robots and offer hospital-visit escorts funded through its hometown donation program.",
+      "takeaway": "Home-care technology suppliers can track how Gwangyang selects local providers and defines the support it expects from care robot vendors.",
+      "sources": [
+        {
+          "label": "Gwangyang city announcement (Korean)",
+          "url": "https://gwangyang.go.kr/kor/board.es?act=view&bid=0057&list_no=311899&mid=a11007000000"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Seoul hospital registers hip surgery recovery study",
+      "summary": "Eunpyeong St. Mary’s Hospital registered a prospective observational study that plans to follow 110 adults undergoing hip surgery, without adding any treatment beyond routine care. The team will track pain, walking and functional recovery, and other outcomes through the first postoperative outpatient visit; recruitment had not begun at registration.",
+      "takeaway": "Companies developing recovery-monitoring tools can use the protocol to identify outcomes and follow-up points for a separate validation study with a Korean hospital.",
+      "sources": [
+        {
+          "label": "Korean clinical research registry record (KCT0013163)",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013163&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea bundles payment for selected surgical supplies",
+      "summary": "South Korea issued final reimbursement notice No. 2026-261 on December 17, effective January 1, 2027. It folds certain surgical cutting devices used in appendix and uterine procedures and adhesion barriers used in uterine procedures and cesarean deliveries into bundled payments for the relevant diagnosis-related groups.",
+      "takeaway": "Suppliers should check the affected procedure and product codes before assuming Korean hospitals can bill these items separately.",
+      "sources": [
+        {
+          "label": "HIRA reimbursement notice (Korean)",
+          "url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=12423&brdScnBltNo=4&pgmid=HIRAA020002000100"
+        }
+      ]
+    }
   ]
 }
