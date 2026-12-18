@@ -1216,5 +1216,51 @@
         }
       ]
     }
+  ],
+  "2026-12-19": [
+    {
+      "category": "Healthcare",
+      "title": "Korea maps local frailty rates for the first time",
+      "summary": "The Korea Disease Control and Prevention Agency released the first local frailty estimates in its Community Health Survey on December 17, using the Korean FRAIL screening tool for adults aged 65 and older. South Chungcheong recorded the highest provincial frailty rate at 11.5%, and the province says it plans to expand prevention programs to 15 cities and counties by 2030.",
+      "takeaway": "Companies offering frailty screening or exercise programs can use the local data to identify public health centers that may be interested in a pilot.",
+      "sources": [
+        {
+          "label": "KDCA Community Health Survey release (Korean)",
+          "url": "https://www.kdca.go.kr/bbs/kdca/41/313843/artclView.do"
+        },
+        {
+          "label": "Yonhap coverage of South Chungcheong’s plan (Korean)",
+          "url": "https://www.yna.co.kr/view/AKR20261218042400063?section=society%2Fall"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean hospital compares wearable gait robots after stroke",
+      "summary": "Chung-Ang University Gwangmyeong Hospital is recruiting for a randomized pilot study that will assign 20 people with subacute stroke to four weeks of wearable robot training overground or on a treadmill, alongside standard rehabilitation. A blinded assessor will measure change in 10-meter walking speed as the primary outcome, and participants will separately rate their experience with the device and training.",
+      "takeaway": "Rehabilitation device developers can use the protocol as a starting point for discussing a head-to-head study with a Korean hospital.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov registration NCT08003918",
+          "url": "https://clinicaltrials.gov/study/NCT08003918"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korean bill would narrow prior review of device changes",
+      "summary": "A bill introduced in the National Assembly on December 17 would limit prior approval, certification or notification of medical device changes to those affecting safety or effectiveness. It would let companies manage other changes themselves, but the bill has not been enacted and current requirements still apply.",
+      "takeaway": "Manufacturers planning updates for Korea should keep using the current change-control process and track bill 2224045 for any future reduction in filing requirements.",
+      "sources": [
+        {
+          "label": "National Assembly bill record (Korean)",
+          "url": "https://likms.assembly.go.kr/bill/billDetail.do?ageFrom=22&ageTo=22&billId=PRC_F69EE326FE0E4F679754D7E9013593"
+        },
+        {
+          "label": "Korean industry association publication reproducing the bill summary (Korean)",
+          "url": "https://www.kmdianews.com/news/articleView.html?idxno=71847"
+        }
+      ]
+    }
   ]
 }
