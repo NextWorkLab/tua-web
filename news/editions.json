@@ -1262,5 +1262,43 @@
         }
       ]
     }
+  ],
+  "2026-12-20": [
+    {
+      "category": "Healthcare",
+      "title": "Paju recruits providers for its 2027 integrated care program",
+      "summary": "Paju opened a call on December 18 for providers of local integrated care services, including daily living support, health management, long-term care and housing support. The 2027 program serves adults aged 65 and older and eligible younger residents with severe disabilities who need integrated care, and applications run December 21–23.",
+      "takeaway": "International home-care companies can use the call to identify local service categories and look for Korean providers that could incorporate their products into care delivery.",
+      "sources": [
+        {
+          "label": "Paju City provider recruitment notice (Korean)",
+          "url": "https://www.paju.go.kr/dong/user/board/BD_board.view.do?bbsCd=1022&q_ctgCd=4063&seq=20261218105414477"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean hospitals register a seven-site dry-eye trial",
+      "summary": "Kyungpook National University Hospital posted the registration of a completed, randomized phase 4 trial comparing two eye drops, cyclosporine and rebamipide, in 126 adults across seven Korean sites. The trial’s primary endpoint was the 12-week change in corneal fluorescein staining, and the registry had not posted results.",
+      "takeaway": "Ophthalmic companies planning Korean validation studies can use the registry to identify clinical sites and see how the investigators standardized their primary endpoint.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov registration NCT08003112",
+          "url": "https://clinicaltrials.gov/study/NCT08003112"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea updates procedures for government-ordered device recalls",
+      "summary": "The Ministry of Food and Drug Safety issued revised instructions for officials handling government-ordered medical device recalls on December 17. The instructions tell regional offices to document the timing, content and recipient of recall orders communicated by phone and give the company responsible for the recall a checklist for each stage.",
+      "takeaway": "Overseas manufacturers and their Korean importers should review the checklist together and confirm who receives recall notices and coordinates the local response.",
+      "sources": [
+        {
+          "label": "MFDS government recall guidance (Korean)",
+          "url": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0010&menuKey=37&seq=15324"
+        }
+      ]
+    }
   ]
 }
