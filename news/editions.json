@@ -1300,5 +1300,47 @@
         }
       ]
     }
+  ],
+  "2026-12-21": [
+    {
+      "category": "Healthcare",
+      "title": "Yongin reviews its volunteer home-care programme",
+      "summary": "Yongin held a December 18 review of its integrated-care programme, in which trained residents visit households and connect people to local support. The city plans to expand from 35 households served in 2026 to 80 in 2027, with applications for new volunteers open December 21–28.",
+      "takeaway": "Companies offering home-care tools can ask the city and its community welfare council how volunteers identify needs and pass referrals to professional services.",
+      "sources": [
+        {
+          "label": "Yongin City recruitment notice and expansion plan",
+          "url": "https://www.yongin.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1020&q_bbscttSn=20261215074617928"
+        },
+        {
+          "label": "December 18 programme review",
+          "url": "https://www.gnjn.co.kr/news/articleView.html?idxno=136881"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "St. Vincent’s Hospital registers a randomized liver surgery study",
+      "summary": "St. Vincent’s Hospital in South Korea publicly registered a recruiting randomized trial on December 18 that compares anatomic with non-anatomic liver resection and aims to enroll 238 participants. The primary endpoint is two-year disease-free survival, and the registry has not posted results.",
+      "takeaway": "Surgical technology companies can use the protocol to identify a potential Korean research partner and understand the follow-up needed to evaluate cancer outcomes.",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov registration NCT08002930",
+          "url": "https://clinicaltrials.gov/study/NCT08002930"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Chungbuk National University Hospital reopens ventilator tender",
+      "summary": "Chungbuk National University Hospital reissued its tender for three ventilator sets for its regional maternal and child medical centre on December 18. The hospital’s procurement notice lists a bid submission deadline of noon on December 24 Korea time; no purchase award is announced in the notice.",
+      "takeaway": "Ventilator manufacturers and their Korean distributors can review the hospital’s specifications and registration requirements before deciding whether to bid.",
+      "sources": [
+        {
+          "label": "Chungbuk National University Hospital tender 2026-0230",
+          "url": "https://hls.cbnuh.or.kr/sp/bd/bd3140popup.view?totbidno=2026-0230"
+        }
+      ]
+    }
   ]
 }
