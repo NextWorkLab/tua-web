@@ -1342,5 +1342,47 @@
         }
       ]
     }
+  ],
+  "2026-12-22": [
+    {
+      "category": "Healthcare",
+      "title": "Korea convenes a council to support local integrated care",
+      "summary": "On December 21, the Ministry of the Interior and Safety announced the first meeting of a 26-member council bringing together government and outside experts. Its remit includes helping local communities implement integrated care and improving coordination between public and private organisations to identify households that need support.",
+      "takeaway": "Overseas home-care companies should watch for local implementation plans and identify municipal or community partners rather than treat the announcement as a funding or procurement call.",
+      "sources": [
+        {
+          "label": "Ministry of the Interior and Safety announcement",
+          "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131967"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Bundang hospital registers a trial for difficult-to-treat cancer pain",
+      "summary": "Seoul National University Bundang Hospital registered an exploratory trial on December 21 that plans to randomize 40 patients with intractable upper abdominal cancer pain to a one-sided or two-sided nerve procedure. The primary endpoint is the change in Brief Pain Inventory pain intensity at one month, and the registry lists the study as not yet recruiting.",
+      "takeaway": "Companies developing pain-management technology can use the registration to identify a Korean research team and see how it plans to measure pain, function and safety.",
+      "sources": [
+        {
+          "label": "Korean Clinical Research Information Service record KCT0013185",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013185&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Chungju Medical Center opens a haemodialysis equipment tender",
+      "summary": "Chungju Medical Center issued a tender on December 21 for haemodialysis equipment, with an announced budget of KRW 49.8 million. The notice requires specification documents by 11 a.m. and electronic bids by 2 p.m. Korea time on December 28.",
+      "takeaway": "Overseas manufacturers should check whether their Korean distribution partner meets local bidder requirements and can supply the required device authorization and technical documents.",
+      "sources": [
+        {
+          "label": "Korea ON-line E-Procurement tender R26BK01916692-000",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916692&bidPbancOrd=000"
+        },
+        {
+          "label": "Hospital notice reproduced by BidPro",
+          "url": "https://www.bidpro.co.kr/n0_ipchal/konggo/item/konggo_view.asp?num=5552566"
+        }
+      ]
+    }
   ]
 }
