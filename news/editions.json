@@ -1384,5 +1384,47 @@
         }
       ]
     }
+  ],
+  "2026-12-23": [
+    {
+      "category": "Healthcare",
+      "title": "Chuncheon reports results from a senior-centre exercise programme",
+      "summary": "Chuncheon reported on December 22 that its 20-week programme offered twice-weekly strength, flexibility and balance sessions at 10 senior centres, alongside nutrition education. Among Sinbuk participants who completed both assessments, 78% maintained or improved at least two of three measures: muscle mass, grip strength and physical performance.",
+      "takeaway": "Companies offering community exercise or functional assessment tools can look to Chuncheon’s public health centre and its local college partner as examples of how such programmes are delivered and measured.",
+      "sources": [
+        {
+          "label": "Chuncheon City programme results",
+          "url": "https://www.chuncheon.go.kr/mayor/newsroom/press-release/?bbsId=BBSMSTR_000000000335&flag=view&nttId=533049"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean hospitals register a device trial for childhood ADHD",
+      "summary": "A Korean multicentre study registered on December 22 plans to randomize 144 children aged 7 to 12 with ADHD to active or sham external trigeminal nerve stimulation for four weeks. The trial is listed as recruiting and will assess attention and safety; the registry does not report results.",
+      "takeaway": "Device developers can use the registration to identify Korean clinical partners and see how a local team designed a sham-controlled paediatric device study.",
+      "sources": [
+        {
+          "label": "Korean Clinical Research Information Service record KCT0013193",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013193&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Busan institute opens intravascular ultrasound tender",
+      "summary": "The Dongnam Institute of Radiological and Medical Sciences issued a December 22 tender for one intravascular ultrasound system. Electronic bids close at 10 a.m. Korea time on December 30, and the tender requires the supplier to cover installation and operator training.",
+      "takeaway": "Imaging manufacturers should confirm that their Korean distribution partner can meet both the technical specifications and the on-site service requirements.",
+      "sources": [
+        {
+          "label": "Korea ON-line E-Procurement tender R26BK01919675-000",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919675&bidPbancOrd=000"
+        },
+        {
+          "label": "Tender notice reproduced by Seoul Bid",
+          "url": "https://seoul.bid/bids/R26BK01919675?src=open_org"
+        }
+      ]
+    }
   ]
 }
