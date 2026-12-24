@@ -1464,5 +1464,43 @@
         }
       ]
     }
+  ],
+  "2026-12-25": [
+    {
+      "category": "Healthcare",
+      "title": "Gwangju’s Dong-gu district signs 14 integrated care partners",
+      "summary": "Dong-gu announced agreements with 14 local providers for its 2027 integrated care program. The providers will coordinate daily living assistance, health and medical support, and home improvements according to residents’ needs.",
+      "takeaway": "International home-care companies can use the district’s provider network to identify potential partners for local implementation.",
+      "sources": [
+        {
+          "label": "District announcement reported by The Fact",
+          "url": "https://news.tf.co.kr/read/releasecopy/2405349.htm"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Kangwon National University Hospital registers a gout app trial",
+      "summary": "The hospital registered an open-label randomized trial targeting 40 adults with gout to compare an AI-enabled app for medication reminders and symptom tracking with usual care alongside urate-lowering treatment. The primary outcome is serum urate at 12 weeks; the study is recruiting and has not reported results.",
+      "takeaway": "Digital health companies can use this protocol as an example of pairing app-based adherence support with a clinical endpoint in a Korean hospital trial.",
+      "sources": [
+        {
+          "label": "Korean clinical study registry (KCT0013215)",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013215&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Seoul National University Hospital reissues an infusion pump tender",
+      "summary": "Seoul National University Hospital reissued a tender for one nonmagnetic infusion pump set. The hospital’s purchasing platform listed the reissued notice on December 24 under tender number 2026-2765.",
+      "takeaway": "Overseas infusion-device suppliers can use the notice to check the hospital’s specifications and ask their Korean distribution partners about bid eligibility.",
+      "sources": [
+        {
+          "label": "EZmedicom hospital tender listing (2026-2765)",
+          "url": "https://ezmedicom.com/bid/announcement/list?pageIndex=1"
+        }
+      ]
+    }
   ]
 }
