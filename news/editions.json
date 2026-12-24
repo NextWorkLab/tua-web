@@ -1426,5 +1426,43 @@
         }
       ]
     }
+  ],
+  "2026-12-24": [
+    {
+      "category": "Healthcare",
+      "title": "Seoul raises its 2027 integrated care budget to KRW 26.2 billion",
+      "summary": "Seoul confirmed that its 2027 integrated care budget will rise from KRW 10 billion to KRW 26.2 billion. The city plans to expand eligibility to all people under 65 with severe disabilities and work with its public housing corporation on short-stay housing for patients who cannot go straight home after discharge.",
+      "takeaway": "Companies offering home-care or discharge support should watch for district-level implementation and partnership opportunities as Seoul rolls out the expansion.",
+      "sources": [
+        {
+          "label": "Seoul Metropolitan Government announcement",
+          "url": "https://mayor.seoul.go.kr/oh/seoul/newsView.do?curPage=1&internal_source=main_mayor&photoGallerySn=4990"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Yonsei registers a trial of a Parkinson’s app for patients and caregivers",
+      "summary": "A Yonsei University team registered an open-label randomized trial targeting 64 patient–caregiver pairs to compare a six-week app covering symptom monitoring and self-management with usual care. The registry lists the study as recruiting and specifies agreement between patients’ and caregivers’ symptom ratings as the primary outcome; no results are reported.",
+      "takeaway": "Digital health companies can look to this study for a Korean evaluation model that measures both the patient’s and the caregiver’s experience.",
+      "sources": [
+        {
+          "label": "Korean clinical study registry (KCT0013206)",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013206&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "MFDS proposes changes to device review fees and online advertising oversight",
+      "summary": "South Korea’s Ministry of Food and Drug Safety proposed changes to medical device authorization, review, and preliminary consultation fees, as well as procedures for monitoring online labeling and advertising. The implementing rules are not final and are open for public comment through February 1, 2027; the underlying law is scheduled to take effect on March 16, 2027.",
+      "takeaway": "Device makers planning Korean submissions should monitor the final fee schedule and review online claims with their local importers.",
+      "sources": [
+        {
+          "label": "MFDS consultation notice",
+          "url": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0009&menuKey=33&seq=44348"
+        }
+      ]
+    }
   ]
 }
