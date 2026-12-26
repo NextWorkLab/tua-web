@@ -1502,5 +1502,43 @@
         }
       ]
     }
+  ],
+  "2026-12-26": [
+    {
+      "category": "Healthcare",
+      "title": "Gochang opens a short-stay home for older adults after discharge",
+      "summary": "Gochang County opened a short-stay facility in Daesan on December 24 for older adults who need support before returning home from hospital. Eligible residents can stay for up to three months and receive coordinated services such as home-based medical care, exercise visits and meal support.",
+      "takeaway": "Companies offering functional assessment or post-discharge follow-up can look to the county and its local care providers as potential pilot partners.",
+      "sources": [
+        {
+          "label": "News1 report on the county’s opening",
+          "url": "https://www.news1.kr/local/jeonbuk/6398010"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Severance registers a nine-site trial of transfusion strategies in cardiac intensive care",
+      "summary": "Severance Hospital registered an open-label randomized trial that plans to enroll 200 adults with cardiogenic shock receiving VA-ECMO at nine Korean sites and compare two transfusion strategies. The primary endpoint is all-cause mortality 180 days after randomization, and recruitment had not yet begun at registration.",
+      "takeaway": "Developers of critical-care monitoring or circulatory support technologies can use the registry to identify Korean centers with experience coordinating intensive-care trials.",
+      "sources": [
+        {
+          "label": "Korean clinical trial registry (KCT0013217)",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013217&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea finalizes separate payments for outsourced laboratory tests",
+      "summary": "The Ministry of Health and Welfare issued a final notice on December 24 restructuring reimbursement for outsourced specimen testing and establishing criteria for separate payments. The Health Insurance Review and Assessment Service lists January 1, 2027 as the effective date for the amendment.",
+      "takeaway": "Diagnostics companies should revisit pricing and contracting with Korean clinics and reference laboratories to account for how the new rules allocate payments.",
+      "sources": [
+        {
+          "label": "HIRA notice and implementation guidance (MOHW No. 2026-272)",
+          "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12439"
+        }
+      ]
+    }
   ]
 }
