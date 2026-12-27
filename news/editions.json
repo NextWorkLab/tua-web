@@ -1540,5 +1540,43 @@
         }
       ]
     }
+  ],
+  "2026-12-27": [
+    {
+      "category": "Healthcare",
+      "title": "Imsil County signs nine partners for its 2027 integrated care program",
+      "summary": "Imsil County announced on December 24 that it had signed agreements with nine local providers to support older adults and people with disabilities who need help living at home. The county plans to spend KRW 635 million in 2027 on services such as meal and household support, transport to medical appointments and home adaptations.",
+      "takeaway": "Companies offering care coordination or transport tools can identify potential pilot partners among the county’s welfare providers and transport operators.",
+      "sources": [
+        {
+          "label": "Press News report on the county announcement",
+          "url": "https://pressna.com/news/newsview.php?ncode=1065578723511024"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Asan Medical Center registers a spinal anesthesia study for older knee-replacement patients",
+      "summary": "An Asan Medical Center team registered an open-label, single-arm phase 2 study that plans to enroll 50 adults aged 65 to 80 undergoing elective total knee replacement. The team will estimate the dose of hyperbaric bupivacaine needed to achieve a predefined sensory block within 25 minutes in 90% of participants; recruitment had not yet started at registration.",
+      "takeaway": "Companies developing anesthesia or perioperative monitoring tools can use the protocol to identify an Asan team and review its planned assessment workflow.",
+      "sources": [
+        {
+          "label": "Korean clinical study registry (KCT0013218)",
+          "url": "https://www.khidi.or.kr/mdtis/crisInfo/crisView?crisNumber=KCT0013218&menuId=MENU03215"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "MFDS publishes procedures for emergency medical device supply",
+      "summary": "The Ministry of Food and Drug Safety published guidance for its staff on issuing emergency production or import orders and taking distribution measures for medical devices used in a public health crisis. The document sets out administrative procedures and does not itself issue an order for a particular product.",
+      "takeaway": "Overseas suppliers of crisis-response devices can use the guidance to clarify who would coordinate an emergency supply request with their Korean importer.",
+      "sources": [
+        {
+          "label": "MFDS emergency medical device supply guidance",
+          "url": "https://www.mfds.go.kr/brd/m_1059/view.do?seq=15326"
+        }
+      ]
+    }
   ]
 }
