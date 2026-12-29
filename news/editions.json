@@ -1578,5 +1578,43 @@
         }
       ]
     }
+  ],
+  "2026-12-29": [
+    {
+      "category": "Healthcare",
+      "title": "Jeju expands home care and plans a post-discharge recovery facility",
+      "summary": "Jeju Province announced its 2027 integrated care plan on December 28, with home medical care centres set to increase from eight to ten and hospital discharge partners from 18 to 19. Jeju City plans to open its first short-stay recovery facility for patients who need support before returning home.",
+      "takeaway": "Overseas companies offering home monitoring or rehabilitation tools can look to participating hospitals and home care centres as potential partners for testing discharge-to-home workflows.",
+      "sources": [
+        {
+          "label": "Yonhap report on Jeju's announcement (Korean)",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261228066100056"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Pohang hospital studies a glucose-monitoring and coaching app",
+      "summary": "Pohang Stroke and Spine Hospital researchers enrolled 100 participants in a 12-week uncontrolled study of mobile coaching with continuous glucose monitoring during the first two weeks. Estimated HbA1c fell by 0.30 percentage points in the cerebrovascular disease group, but 22% of participants had incomplete follow-up and the study cannot establish a causal effect.",
+      "takeaway": "For companies validating digital coaching in Korea, the study offers a hospital-led evaluation model and highlights the need to plan for higher dropout among medically complex patients.",
+      "sources": [
+        {
+          "label": "Original study in the Journal of Clinical Medicine",
+          "url": "https://www.mdpi.com/2077-0383/16/1/219"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea adds chest wall oscillation and CT to targeted claims reviews",
+      "summary": "On December 28, the Health Insurance Review and Assessment Service announced 13 items for targeted claims review in 2027, adding high-frequency chest wall oscillation for general hospitals and smaller hospitals and clinics. CT imaging and selected nerve conduction tests were also added for smaller hospitals and clinics; the announcement concerns claims review, not new reimbursement rates.",
+      "takeaway": "Device makers should ask Korean hospital partners how they document appropriate use and billing for the affected procedures before estimating uptake.",
+      "sources": [
+        {
+          "label": "HIRA announcement and 2027 review list (Korean)",
+          "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12020"
+        }
+      ]
+    }
   ]
 }
