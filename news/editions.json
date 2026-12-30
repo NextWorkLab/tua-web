@@ -1616,5 +1616,55 @@
         }
       ]
     }
+  ],
+  "2026-12-30": [
+    {
+      "category": "Healthcare",
+      "title": "Korea finalizes its first national integrated care plan",
+      "summary": "On December 29, the Ministry of Health and Welfare released its 2026–2030 plan, targeting integrated care for 980,000 older adults and 150,000 people with disabilities by 2030. The plan calls for wider preventive healthcare and home rehabilitation services, with 30 public care centres planned for a pilot in 2027.",
+      "takeaway": "International providers of rehabilitation, remote monitoring and care coordination tools can follow municipal implementation plans to identify potential local partners.",
+      "sources": [
+        {
+          "label": "Ministry of Health and Welfare announcement",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795811&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
+        },
+        {
+          "label": "Official policy briefing",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156795829"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Pusan National University evaluates semi-automated dental imaging analysis",
+      "summary": "Researchers retrospectively analyzed jaw-joint radiographs from 1,129 symptomatic patients using an algorithm that measures joint space after manual tracing. Agreement between observers for anterior and posterior space measurements was 0.835 and 0.906, respectively, but the method showed limited discrimination among clinical diagnoses and independent accuracy remains untested.",
+      "takeaway": "Dental imaging companies could explore validation studies with the university's oral radiology and oral medicine teams, including external accuracy and repeatability testing.",
+      "sources": [
+        {
+          "label": "Diagnostics – original research",
+          "url": "https://www.mdpi.com/2075-4418/17/1/72"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea weighs permanent insurance coverage for medical AI",
+      "summary": "At a December 28 National Assembly forum, a health ministry official outlined work toward a permanent insurance listing framework for medical AI in the first quarter of 2027. Options under discussion include AI-specific evaluation and monitoring criteria and performance-based payments to healthcare institutions, rather than a finalized tariff.",
+      "takeaway": "Overseas AI vendors should prepare locally relevant clinical and economic evidence while tracking the emerging reimbursement criteria.",
+      "sources": [
+        {
+          "label": "National Assembly Library – forum details",
+          "url": "https://nsp.nanet.go.kr/trend/seminar/detail.do?listChk=list&seminarControlNo=SEMI0000007475"
+        },
+        {
+          "label": "Medical Times – forum reporting",
+          "url": "https://medicaltimes.com/Users/News/NewsView.html?ID=1172760"
+        },
+        {
+          "label": "Industry association statement reported December 29",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=158920"
+        }
+      ]
+    }
   ]
 }
