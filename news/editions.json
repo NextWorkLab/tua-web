@@ -1666,5 +1666,43 @@
         }
       ]
     }
+  ],
+  "2026-12-31": [
+    {
+      "category": "Healthcare",
+      "title": "Busan’s Sasang district expands its integrated care network",
+      "summary": "Sasang district announced on December 30 that it had signed agreements with 12 local service providers the previous day. The partners plan to deliver 18 integrated care programs, including support after hospital discharge, independent-living training and community monitoring.",
+      "takeaway": "Overseas care technology companies can look to the district and its service-provider network for potential implementation partners.",
+      "sources": [
+        {
+          "label": "Press News – district announcement (Korean)",
+          "url": "https://pressna.com/news/newsview.php?ncode=1065582961130184"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Gangnam Severance evaluates electrolytes as cardiovascular risk markers",
+      "summary": "Researchers analyzed health examination and insurance claims records for 4,704 Korean adults aged 50 and older, of whom 167 developed ischemic heart disease over a median follow-up of 2.2 years. Higher chloride levels were associated with risk before adjustment for sodium, but neither electrolyte improved discrimination beyond conventional risk factors.",
+      "takeaway": "Companies developing cardiovascular risk tools could explore external validation with Korean health screening and claims-linked research teams rather than treating chloride as a proven standalone marker.",
+      "sources": [
+        {
+          "label": "Biomedicines – original cohort study",
+          "url": "https://www.mdpi.com/2227-9059/15/1/63"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "MFDS publishes final re-evaluation results for reusable puncture needles",
+      "summary": "On December 30, the Ministry of Food and Drug Safety published final re-evaluation results for 34 reusable puncture needle products, with four deemed compliant and 30 noncompliant. Three compliant products require updates to their notified instructions for use, while the noncompliant products will undergo administrative enforcement procedures.",
+      "takeaway": "Overseas manufacturers of reusable devices should review Korean evidence requirements for reprocessing methods and reuse limits with their local regulatory partners.",
+      "sources": [
+        {
+          "label": "MFDS notice No. 2026-618 and attached results",
+          "url": "https://www.mfds.go.kr/brd/m_76/view.do?seq=16429"
+        }
+      ]
+    }
   ]
 }
