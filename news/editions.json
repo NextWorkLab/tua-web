@@ -1704,5 +1704,47 @@
         }
       ]
     }
+  ],
+  "2027-01-01": [
+    {
+      "category": "Healthcare",
+      "title": "Gimpo signs agreements with 17 care partners",
+      "summary": "On December 31, Gimpo City signed 2027 integrated-care and daily-living support agreements with 17 organizations, including local medical and pharmacy associations. The city is expanding its locally tailored services from six to eleven, with the budget rising from KRW 300 million to KRW 1.6 billion and new provision planned for home medical visits and medication counseling.",
+      "takeaway": "Overseas home-care technology companies can approach the newly established provider network to explore integration with local care workflows.",
+      "sources": [
+        {
+          "label": "Gimpo City – official announcement (Korean)",
+          "url": "https://m.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041497"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean cohort maps cardiac mortality in older adults with cancer",
+      "summary": "A nationwide retrospective study led by Korean researchers linked insurance claims and mortality records for 267,337 people diagnosed with cancer at age 65 or older. Heart disease mortality rates were highest in the first year after diagnosis for those aged 65–69 and beyond five years for those aged 70 or older, including after adjustment for clinical characteristics.",
+      "takeaway": "Companies evaluating cardio-oncology monitoring tools could explore age-specific and long-term validation with Korean cancer and cardiology research teams.",
+      "sources": [
+        {
+          "label": "Journal of Clinical Medicine – original study",
+          "url": "https://www.mdpi.com/2077-0383/16/1/293"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Five Korean tertiary hospitals receive rehabilitation robots",
+      "summary": "On December 31, MEDISBY reported that it had completed ROBOARM installations and staff training at five hospitals, including Severance, Seoul National University Bundang, Seoul National University, Asan Medical Center and Samsung Medical Center. The company reported that patients began receiving robot-assisted therapy at Severance and Seoul National University Bundang on installation day, but did not disclose purchase terms or clinical outcomes.",
+      "takeaway": "International rehabilitation device companies can look at these hospitals as potential clinical evaluation partners while distinguishing equipment placement from confirmed paid purchases.",
+      "sources": [
+        {
+          "label": "ChosunBiz – company announcement (Korean)",
+          "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/ZQS2AIAQKVHH7OJUBFS7CYC4ZE/"
+        },
+        {
+          "label": "Money Today – installation and clinical use details (Korean)",
+          "url": "https://www.mt.co.kr/future/2026/12/31/2026123110301615530"
+        }
+      ]
+    }
   ]
 }
