@@ -1746,5 +1746,43 @@
         }
       ]
     }
+  ],
+  "2027-01-02": [
+    {
+      "category": "Healthcare",
+      "title": "Guri prepares to recruit integrated-care providers",
+      "summary": "Guri City announced on December 31 that its integrated-care council had adopted the local 2027 plan the previous day, with participation from public health, insurance, medical and welfare organizations. The city plans to begin recruiting and selecting service providers in January and conclude agreements to coordinate healthcare, long-term care and daily-living support.",
+      "takeaway": "Overseas care technology companies can monitor Guri’s upcoming provider calls and identify qualified local organizations for potential partnerships.",
+      "sources": [
+        {
+          "label": "Consumer Times – Guri City announcement (Korean)",
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=734004"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "Korean laboratories compare two automated hematology analyzers",
+      "summary": "Researchers at Gachon University Gil Medical Center and Konkuk University Medical Center compared 144 blood samples selected for elevated mean corpuscular hemoglobin concentration on one analyzer. Only four samples also exceeded the threshold on the other analyzer, and correlation improved from 0.31 initially to 0.74 after warming and 0.73 after plasma replacement.",
+      "takeaway": "Diagnostic device manufacturers could approach these laboratory medicine teams about evaluating instrument-specific interference handling and assay comparability in Korean clinical workflows.",
+      "sources": [
+        {
+          "label": "Diagnostics – original study",
+          "url": "https://www.mdpi.com/2075-4418/17/1/100"
+        }
+      ]
+    },
+    {
+      "category": "Medical",
+      "title": "Korea approves an intensive-care rehabilitation payment pilot",
+      "summary": "On December 30, the Health Insurance Policy Deliberation Committee approved a plan to pilot early functional assessment and individualized rehabilitation by multidisciplinary teams in eligible acute-care hospitals. The pilot payment model groups treatment into 15-minute units, up to eight units per day and 80 in total, rather than establishing nationwide permanent reimbursement.",
+      "takeaway": "International rehabilitation technology suppliers can track participating hospitals and pilot requirements to identify opportunities for functional assessment and bedside therapy equipment.",
+      "sources": [
+        {
+          "label": "Ministry of Health and Welfare – official announcement (Korean)",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pWise=mSub&pWiseSub=C2"
+        }
+      ]
+    }
   ]
 }
